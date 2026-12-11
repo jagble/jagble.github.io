@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Josh Agble, Cybersecurity Engineer</title>
-<meta name="description" content="Josh Agble, cybersecurity engineer focused on identity and access management, incident response, PKI and security automation.">
+<meta name="description" content="Josh Agble, cybersecurity engineer working across security operations, identity and access management, incident response, vulnerability management and security automation.">
 <link rel="icon" href="https://joshagble.com/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://joshagble.com/">
 <meta property="og:title" content="Josh Agble, Cybersecurity Engineer">
-<meta property="og:description" content="Cybersecurity engineer focused on identity and access management, incident response, PKI and security automation.">
+<meta property="og:description" content="Cybersecurity engineer working across security operations, identity and access management, incident response, vulnerability management and security automation.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -349,7 +349,7 @@
     <div>
       <h1 class="hero-name">Josh Agble</h1>
       <p class="tagline">I build secure systems, break them on purpose, and fix what I find.</p>
-      <p class="lede">Cybersecurity engineer with a focus on <strong>identity and access management</strong>. I work across Entra ID, Active Directory and Okta, and on incident response, log analysis, PKI and security automation in Python and PowerShell. Every claim on this page links to the evidence.</p>
+      <p class="lede">Cybersecurity engineer working across <strong>security operations, identity and access management, and automation</strong>. I've built and secured Active Directory, Entra ID and PKI environments, handled incident response, and I'm training in threat hunting and vulnerability management. Every claim on this page links to the evidence.</p>
       <div class="actions">
         <a class="btn btn-primary" href="mailto:joshuaagble@gmail.com">Email me</a>
         <a class="btn btn-quiet" href="https://linkedin.com/in/joshagble/">LinkedIn</a>
@@ -405,16 +405,28 @@
       <p class="section-intro">Most run on one fictional defense contractor, Potomac Defense Systems, and each picks up the gaps the last one found.</p>
       <div class="projects">
         <article class="project">
-          <h3><a href="https://github.com/jagble/hybrid-iam-jml-lab">Hybrid identity and lifecycle automation</a></h3>
-          <p>A PowerShell engine that gives people access on day one, changes it when their job changes, and removes it when they leave, across Active Directory and Entra ID.</p>
-        </article>
-        <article class="project">
-          <h3><a href="https://github.com/jagble/zero-trust-iam-lab">Zero Trust access and governance</a></h3>
+          <h3><a href="https://github.com/jagble/zero-trust-iam-lab">Zero Trust access and incident response</a></h3>
           <p>Conditional Access, just-in-time admin with PIM, access requests with approvals, access reviews, incident response and non-human identities in Entra ID.</p>
         </article>
         <article class="project">
           <h3><a href="https://github.com/jagble/federated-sso-pki-lab">Federated SSO and PKI</a></h3>
           <p>An AD FS to Entra ID migration, SAML and OIDC apps, an internal certificate authority, and certificate-based sign-in required by Conditional Access.</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/jagble/dns-incident-response-automation">DNS incident response automation</a></h3>
+          <p>My capstone for a B.S. in IT: Python that finds hijacked devices, opens help desk tickets through an API, fixes every device over SSH, and keeps watching.</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/jagble/hybrid-iam-jml-lab">Hybrid identity and lifecycle automation</a></h3>
+          <p>A PowerShell engine that gives people access on day one, changes it when their job changes, and removes it when they leave, across Active Directory and Entra ID.</p>
+        </article>
+        <article class="project">
+          <h3>Security operations training<span class="tag">In progress</span></h3>
+          <p>SOC work in a cyber range: threat hunting in Microsoft Defender with KQL, vulnerability management, and mapping what I find to MITRE ATT&amp;CK and NIST.</p>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/jagble">Active Directory and help desk</a></h3>
+          <p>A Windows Server domain in Azure with Group Policy and 10,000+ scripted users, and an osTicket help desk with SLAs, routing and escalation.</p>
         </article>
         <article class="project">
           <h3><a href="https://github.com/jagble/okta-workforce-identity-lab">Okta workforce identity</a><span class="tag">Building now</span></h3>
@@ -424,12 +436,8 @@
           <h3><a href="https://github.com/jagble/identity-security-metrics">Identity security metrics</a><span class="tag">Building now</span></h3>
           <p>A Databricks pipeline that turns HR, MFA and sign-in data into metrics with targets, detects account takeover with rules and machine learning, and reports it in dashboards.</p>
         </article>
-        <article class="project">
-          <h3><a href="https://github.com/jagble/dns-incident-response-automation">DNS incident response automation</a></h3>
-          <p>My capstone for a B.S. in IT: Python that finds hijacked devices, opens help desk tickets through an API, fixes every device over SSH, and keeps watching.</p>
-        </article>
       </div>
-      <p class="more">More, including Active Directory and help desk projects, on <a href="https://github.com/jagble">GitHub</a>.</p>
+      <p class="more">Every project, with build logs and screenshots, is on <a href="https://github.com/jagble">GitHub</a>.</p>
     </div>
   </section>
 
@@ -639,12 +647,12 @@
     <div class="wrap">
         <h2>Skills</h2>
         <div class="skills skills-grid">
+          <div><h3>Security operations</h3><p>Incident response, log analysis with KQL, Log Analytics, Azure Monitor alerts, Windows event logs, Identity Protection risk detections; training in threat hunting and vulnerability management with Microsoft Defender</p></div>
           <div><h3>Identity and access management</h3><p>Entra ID, Active Directory, Entra Connect, Okta, Conditional Access, MFA and passkeys, PIM, joiner-mover-leaver automation, RBAC, access reviews</p></div>
-          <div><h3>Security operations</h3><p>Incident response, log analysis with KQL, Log Analytics, Azure Monitor alerts, Identity Protection risk detections, Windows event logs</p></div>
           <div><h3>PKI and federation</h3><p>AD CS, certificate templates, certificate-based authentication, SAML 2.0, OpenID Connect, OAuth 2.0 with PKCE, AD FS migration</p></div>
           <div><h3>Network and cloud security</h3><p>Microsoft Azure, network security groups, DNS, Wireshark, VyOS, GNS3, AWS fundamentals</p></div>
-          <div><h3>Automation</h3><p>Python, PowerShell, Microsoft Graph, REST APIs, SSH automation with Paramiko</p></div>
-          <div><h3>Principles I build on</h3><p>Zero Trust, least privilege, separation of duties, admin tiering, ITIL 4 service management</p></div>
+          <div><h3>Automation</h3><p>Python, PowerShell, Bash, Microsoft Graph, REST APIs, SSH automation with Paramiko</p></div>
+          <div><h3>Frameworks and principles</h3><p>MITRE ATT&amp;CK, NIST, Zero Trust, least privilege, separation of duties, admin tiering, ITIL 4 service management</p></div>
         </div>
       </div>
     </div>
@@ -652,8 +660,8 @@
 
   <section class="contact" id="contact">
     <div class="wrap">
-      <h2>Hiring for cybersecurity or identity work? Let's talk.</h2>
-      <p class="section-intro">I'm looking for cybersecurity engineering roles, especially in identity and access management, including federal and defense work.</p>
+      <h2>Hiring for cybersecurity or IT work? Let's talk.</h2>
+      <p class="section-intro">I'm looking for roles in cybersecurity, security operations, identity and access management, and IT, including federal and defense work. I'm open to relocating.</p>
       <div class="actions">
         <a class="btn btn-primary" href="mailto:joshuaagble@gmail.com">joshuaagble@gmail.com</a>
         <a class="btn btn-quiet" href="https://linkedin.com/in/joshagble/">LinkedIn</a>
